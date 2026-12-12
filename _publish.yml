@@ -2,3 +2,6 @@
   quarto-pub:
     - id: d7a46ace-2641-4100-84ac-fd7b1e4a85d8
       url: https://vhgauto.quarto.pub/gistaq-parana
+  posit-connect-cloud:
+    - id: 01a26abf-371f-8d4a-2d01-6574d92e4b5c
+      url: https://connect.posit.cloud/vhgauto/content/01a26abf-371f-8d4a-2d01-6574d92e4b5c
